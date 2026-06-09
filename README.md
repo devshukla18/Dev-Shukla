@@ -19,9 +19,10 @@ I'm a Computer Science undergraduate passionate about transforming data into act
 ## 🛠️ Skills & Technologies
 
 ### Analytics & Business Intelligence
-Power BI
-Excel
-Tableau
+
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)
 
 ### Programming
 
@@ -87,7 +88,7 @@ Machine Learning-based land use and land cover classification using Landsat 8 im
 
 ## 📫 Connect With Me
 
-* LinkedIn: [[www.linkedin.com/in/devshukla002/](https://www.linkedin.com/in/devshukla002/)]
+* LinkedIn: [www.linkedin.com/in/devshukla002](http://www.linkedin.com/in/devshukla002)
 * Email: [devu020asa@gmail.com](mailto:devu020asa@gmail.com)
 * GitHub: github.com/devshukla18
 
