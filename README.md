@@ -90,7 +90,7 @@ Machine Learning-based land use and land cover classification using Landsat 8 im
 
 * LinkedIn: [www.linkedin.com/in/devshukla002](http://www.linkedin.com/in/devshukla002)
 * Email: [devu020asa@gmail.com](mailto:devu020asa@gmail.com)
-* GitHub: github.com/devshukla18
+* GitHub: github.com/devshukla002
 
 ---
 
